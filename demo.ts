@@ -1,0 +1,7 @@
+export type Story = { id:string; title:string; slug:string; author:string; category:string; status:string; cover_url:string; synopsis:string; genres:string[] };
+export const demoStories: Story[] = [
+ {id:'demo-1',title:'005: Twin Suns Blazing!',slug:'twin-suns-blazing',author:'18TRIP',category:'main',status:'40 Chapters',cover_url:'',synopsis:'HAMA steadily grows as a designated tourism region as HAMA Tours ventures into its second year with new things in store.',genres:['Main Story']},
+ {id:'demo-2',title:'ICICLE PALACE',slug:'icicle-palace',author:'Yukikaze Kamina',category:'personal',status:'5 Chapters',cover_url:'',synopsis:'Since a young age, Yukikaze has struggled with finding a purpose within his skating, until he starts having a recurring dream that changes his very being.',genres:['Novel']},
+ {id:'demo-3',title:'AGE OF WINTER',slug:'age-of-winter',author:'Yukikaze Kamina',category:'personal',status:'3 Chapters',cover_url:'',synopsis:'Yukikaze recalls a story of the hardest period in his skating career, reflecting on his growth and plans for his future.',genres:['Novel']},
+ {id:'demo-4',title:'Voyage with You',slug:'voyage-with-you',author:'18TRIP',category:'event',status:'12 Chapters',cover_url:'',synopsis:'A new project is introduced that has a goal of featuring each ward of HAMA individually. The Morning Team are the first in the company to create a tour for this project.',genres:['Event Story']}
+];
